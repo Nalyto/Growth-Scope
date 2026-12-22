@@ -1705,7 +1705,7 @@ function renderWorkspaceSwitcher(){
 async function deleteWorkspace(id){
   const target=workspaces.find(w=>String(w.id)===String(id));
   if(!target || !currentUser)return;
-  const isOwner=target.owner_id===currentUser.id || target.role==='owner';
+  const isOwner=target.owner_id===currentUser.id;
   if(!isOwner){
     alert('Hanya Owner yang dapat menghapus workspace ini.');
     return;
