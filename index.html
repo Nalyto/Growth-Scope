@@ -3133,6 +3133,15 @@ body.gs-night .mobile-bottom-nav button.active{background:#302e68!important;colo
 </style>
 
 </body>
+
+<style id="nalyto-sidebar-push-content-fix-20261222">
+/* Keep the expanded sidebar beside the page instead of covering dashboard content */
+@media(min-width:761px){
+ .side:hover ~ .main,.side:focus-within ~ .main{width:calc(100% - 248px)!important;margin-left:248px!important}
+ .main{box-sizing:border-box;min-width:0}
+}
+</style>
+
 </html>
 
 <style id="nalyto-ui-polish-20261012">
