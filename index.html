@@ -3107,6 +3107,31 @@ body.gs-night .mobile-bottom-nav button{color:#a7b4c8!important}
 body.gs-night .mobile-bottom-nav button.active{background:#302e68!important;color:#d2ceff!important}
 </style>
 
+
+<style id="nalyto-sidebar-rail-hover-20261222">
+/* Collapsed icon rail that expands on hover/focus */
+@media(min-width:761px){
+ .side{width:76px!important;min-width:76px!important;padding:18px 10px 14px!important;overflow:hidden!important;z-index:120!important;transition:width .24s ease,min-width .24s ease,padding .24s ease,box-shadow .24s ease!important}
+ .side:hover,.side:focus-within{width:248px!important;min-width:248px!important;padding:20px 13px 16px!important;box-shadow:18px 0 45px rgba(15,23,42,.18)!important}
+ .main{width:calc(100% - 76px)!important;margin-left:76px!important;transition:width .24s ease,margin-left .24s ease!important}
+ .side .brand-logo{height:48px;min-height:48px;padding:4px 7px 12px!important;margin:0 0 12px!important;justify-content:flex-start;overflow:hidden;white-space:nowrap}
+ .side .sidebar-logo-img{width:38px!important;height:38px!important;min-width:38px!important;object-fit:contain}
+ .side .brand-text,.side .sidebar-section-label,.side .sidebar-tools button div,.side .sidebar-add,.side .sidebar-footer span:not(.status-dot){opacity:0;visibility:hidden;pointer-events:none;transition:opacity .12s ease!important}
+ .side:hover .brand-text,.side:focus-within .brand-text,.side:hover .sidebar-section-label,.side:focus-within .sidebar-section-label,.side:hover .sidebar-tools button div,.side:focus-within .sidebar-tools button div,.side:hover .sidebar-add,.side:focus-within .sidebar-add,.side:hover .sidebar-footer span:not(.status-dot),.side:focus-within .sidebar-footer span:not(.status-dot){opacity:1;visibility:visible;pointer-events:auto;transition:opacity .18s ease .08s!important}
+ .side .brand-text{white-space:nowrap}
+ .side .nav{width:100%;min-width:0}
+ .side .nav button{width:100%;justify-content:flex-start;gap:10px;padding-left:7px!important;white-space:nowrap;overflow:hidden}
+ .side .nav button>span:last-child{opacity:0;visibility:hidden;transition:opacity .12s ease!important}
+ .side:hover .nav button>span:last-child,.side:focus-within .nav button>span:last-child{opacity:1;visibility:visible;transition:opacity .18s ease .08s!important}
+ .side .nav-icon{flex:0 0 34px;width:34px!important;height:34px!important}
+ .side .sidebar-tools button{justify-content:flex-start;min-height:39px;overflow:hidden;white-space:nowrap}
+ .side .sidebar-tools button>span{flex:0 0 22px;text-align:center}
+ .side .sidebar-add{display:flex!important;min-width:0;white-space:nowrap;overflow:hidden}
+ .side .sidebar-footer{white-space:nowrap;overflow:hidden}
+}
+@media(prefers-reduced-motion:reduce){.side,.main{transition:none!important}}
+</style>
+
 </body>
 </html>
 
